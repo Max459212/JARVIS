@@ -1,0 +1,217 @@
+{
+    "assistant_name": "джарвіс",
+    "confidence_threshold": 0.58,
+    "speech_language": "uk-UA",
+    "voice_timeout_seconds": 5,
+    "phrase_time_limit_seconds": 12,
+    "ollama_base_url": "http://127.0.0.1:11434",
+    "ollama_model": "gemma3:1b",
+    "ollama_vision_model": "llava:7b",
+    "ollama_timeout_seconds": 120,
+    "preferred_browser": "Opera GX",
+    "speak_enabled": true,
+    "speak_ai_answers": false,
+    "wake_word_required": false,
+    "assistant_active": true,
+    "auto_execute_voice": true,
+    "auto_learning_enabled": true,
+    "auto_context_seconds": 45,
+    "tts_prefer_ukrainian": true,
+    "tts_engine": "edge_tts",
+    "edge_tts_voice": "uk-UA-OstapNeural",
+    "game_scan_enabled": true,
+    "commands": {
+        "open_google": [
+            "відкрий гугл",
+            "запусти google",
+            "google",
+            "открой гугл",
+            "гугл"
+        ],
+        "open_youtube": [
+            "відкрий ютуб",
+            "запусти youtube",
+            "youtube",
+            "открой ютуб",
+            "ютуб"
+        ],
+        "open_browser": [
+            "відкрий браузер",
+            "запусти браузер",
+            "браузер",
+            "открой браузер"
+        ],
+        "open_opera_gx": [
+            "відкрий opera gx",
+            "відкрий опера gx",
+            "запусти опера gx",
+            "опера gx",
+            "открой оперу gx"
+        ],
+        "open_steam": [
+            "відкрий steam",
+            "відкрий стім",
+            "запусти стім",
+            "открой стим",
+            "стім",
+            "steam"
+        ],
+        "open_discord": [
+            "відкрий discord",
+            "відкрий діскорд",
+            "запусти дискорд",
+            "открой дискорд",
+            "discord",
+            "дискорд"
+        ],
+        "open_spotify": [
+            "відкрий spotify",
+            "відкрий спотіфай",
+            "запусти спотіфай",
+            "открой спотифай",
+            "spotify",
+            "спотіфай",
+            "спотифай"
+        ],
+        "open_telegram": [
+            "відкрий telegram",
+            "відкрий телеграм",
+            "запусти телеграм",
+            "открой телеграм",
+            "telegram"
+        ],
+        "open_notepad": [
+            "відкрий блокнот",
+            "запусти блокнот",
+            "нотатник",
+            "блокнот",
+            "открой блокнот"
+        ],
+        "open_calculator": [
+            "відкрий калькулятор",
+            "запусти калькулятор",
+            "калькулятор",
+            "открой калькулятор"
+        ],
+        "create_folder": [
+            "створи папку",
+            "створити папку",
+            "нова папка",
+            "создай папку"
+        ],
+        "alt_tab": [
+            "перемкни вікно",
+            "наступне вікно",
+            "альт таб",
+            "alt tab"
+        ],
+        "volume_up": [
+            "збільш гучність",
+            "гучніше",
+            "додай звук",
+            "сделай громче"
+        ],
+        "volume_down": [
+            "зменш гучність",
+            "тихіше",
+            "зменши звук",
+            "сделай тише"
+        ],
+        "mouse_left": [
+            "миша вліво",
+            "мишку вліво",
+            "курсор вліво",
+            "мышку влево"
+        ],
+        "mouse_right": [
+            "миша вправо",
+            "мишку вправо",
+            "курсор вправо",
+            "мышку вправо"
+        ],
+        "mouse_up": [
+            "миша вгору",
+            "мишку вверх",
+            "курсор вверх",
+            "мышку вверх"
+        ],
+        "mouse_down": [
+            "миша вниз",
+            "мишку вниз",
+            "курсор вниз",
+            "мышку вниз"
+        ],
+        "mouse_click": [
+            "клік",
+            "натисни мишкою",
+            "клацни",
+            "клик"
+        ],
+        "scroll_down": [
+            "прокрути вниз",
+            "скрол вниз",
+            "листай вниз"
+        ],
+        "scroll_up": [
+            "прокрути вгору",
+            "скрол вверх",
+            "листай вверх"
+        ],
+        "screen": [
+            "що на екрані",
+            "подивись на екран",
+            "аналіз екрана",
+            "що ти бачиш на екрані"
+        ],
+        "time_now": [
+            "котра година",
+            "скільки часу",
+            "який час"
+        ],
+        "date_today": [
+            "яка сьогодні дата",
+            "сьогоднішня дата",
+            "який сьогодні день"
+        ],
+        "help": [
+            "що ти вмієш",
+            "довідка",
+            "команди",
+            "помощь"
+        ],
+        "open_news": [
+            "відкрий новини",
+            "відкрий новости",
+            "покажи новини",
+            "покажи новости",
+            "новини",
+            "новости"
+        ],
+        "ai_help": [
+            "поясни",
+            "що таке",
+            "розкажи",
+            "запитай",
+            "чому",
+            "як зробити"
+        ],
+        "exit": [
+            "завершити роботу",
+            "закрийся",
+            "вийти"
+        ]
+    },
+    "mouse_sensitivity": 220,
+    "scroll_amount": 30,
+    "voice_pause_threshold": 1.94,
+    "voice_phrase_time_limit_seconds": 12,
+    "tts_rate": "+10%",
+    "dictation_after_open": true,
+    "scan_all_drives": true,
+    "mouse_step": 220,
+    "mouse_duration": 0.08,
+    "scroll_step": 7,
+    "auto_screen_enabled": true,
+    "website_learning_enabled": true,
+    "screen_vision_hint": "Для бачення екрана встановіть vision-модель: ollama pull llava:7b або ollama pull llama3.2-vision:11b"
+}

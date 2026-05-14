@@ -1,0 +1,8 @@
+SpeechRecognition
+PyAudio
+requests
+pyautogui
+pyperclip
+pyttsx3
+edge-tts
+Pillow

@@ -1,0 +1,2426 @@
+{
+    "ollama": {
+        "name": "ollama",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\Ollama\\ollama.exe",
+        "kind": "exe",
+        "time": 1778616107.9188173
+    },
+    "браузер opera gx": {
+        "name": "Браузер Opera GX",
+        "target": "C:\\Users\\Max\\Desktop\\Браузер Opera GX.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4126484
+    },
+    "magnify": {
+        "name": "Magnify",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\Magnify.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.3997555
+    },
+    "narrator": {
+        "name": "Narrator",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\Narrator.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.3997746
+    },
+    "on-screen keyboard": {
+        "name": "On-Screen Keyboard",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\On-Screen Keyboard.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.3997927
+    },
+    "internet explorer": {
+        "name": "Internet Explorer",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Internet Explorer.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.399865
+    },
+    "discord": {
+        "name": "Discord",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Discord\\app-1.0.9237\\Discord.exe",
+        "kind": "exe",
+        "time": 1778616107.8197424
+    },
+    "idle python 3.13 64-bit": {
+        "name": "IDLE (Python 3.13 64-bit)",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\IDLE (Python 3.13 64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.400196
+    },
+    "python 3.13 64-bit": {
+        "name": "Python 3.13 (64-bit)",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\Python 3.13 (64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.400217
+    },
+    "python 3.13 manuals 64-bit": {
+        "name": "Python 3.13 Manuals (64-bit)",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\Python 3.13 Manuals (64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4002366
+    },
+    "python 3.13 module docs 64-bit": {
+        "name": "Python 3.13 Module Docs (64-bit)",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\Python 3.13 Module Docs (64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4002554
+    },
+    "steam": {
+        "name": "steam",
+        "target": "C:\\Program Files (x86)\\Steam\\steam.exe",
+        "kind": "exe",
+        "time": 1778616107.5701985
+    },
+    "administrative tools": {
+        "name": "Administrative Tools",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Administrative Tools.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4005466
+    },
+    "command prompt": {
+        "name": "Command Prompt",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Command Prompt.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4005678
+    },
+    "computer": {
+        "name": "computer",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\computer.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4005845
+    },
+    "control panel": {
+        "name": "Control Panel",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Control Panel.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4006011
+    },
+    "file explorer": {
+        "name": "File Explorer",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\File Explorer.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4006174
+    },
+    "run": {
+        "name": "Run",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Run.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4006333
+    },
+    "wargaming.net game center": {
+        "name": "Wargaming.net Game Center",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Wargaming.net\\Wargaming.net Game Center.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4007037
+    },
+    "windows powershell x86": {
+        "name": "Windows PowerShell (x86)",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell (x86).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.40079
+    },
+    "windows powershell": {
+        "name": "Windows PowerShell",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.40081
+    },
+    "winrar": {
+        "name": "WinRAR",
+        "target": "C:\\Program Files\\WinRAR\\WinRAR.exe",
+        "kind": "exe",
+        "time": 1778616107.5266569
+    },
+    "новости в последней версии": {
+        "name": "Новости в последней версии",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\WinRAR\\Новости в последней версии.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4063857
+    },
+    "руководство по консольной версии rar": {
+        "name": "Руководство по консольной версии RAR",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\WinRAR\\Руководство по консольной версии RAR.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.406404
+    },
+    "справка winrar": {
+        "name": "Справка WinRAR",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\WinRAR\\Справка WinRAR.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4064198
+    },
+    "zoom workplace": {
+        "name": "Zoom Workplace",
+        "target": "C:\\Users\\Max\\Desktop\\Zoom Workplace.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4126163
+    },
+    "adobe photoshop 2025": {
+        "name": "Adobe Photoshop 2025",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Adobe Photoshop 2025.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4043577
+    },
+    "anilibrix": {
+        "name": "AniLibrix",
+        "target": "C:\\Program Files\\AniLibrix\\AniLibrix.exe",
+        "kind": "exe",
+        "time": 1778616107.4201508
+    },
+    "epic games launcher": {
+        "name": "Epic Games Launcher",
+        "target": "C:\\Users\\Public\\Desktop\\Epic Games Launcher.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4146476
+    },
+    "excel": {
+        "name": "EXCEL",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+        "kind": "exe",
+        "time": 1778616107.4647572
+    },
+    "immersive control panel": {
+        "name": "Immersive Control Panel",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Immersive Control Panel.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4044178
+    },
+    "microsoft edge": {
+        "name": "Microsoft Edge",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Microsoft Edge.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4044318
+    },
+    "powerpoint": {
+        "name": "PowerPoint",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\PowerPoint.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.404447
+    },
+    "teamviewer": {
+        "name": "TeamViewer",
+        "target": "C:\\Program Files\\TeamViewer\\TeamViewer.exe",
+        "kind": "exe",
+        "time": 1778616107.4957964
+    },
+    "word": {
+        "name": "Word",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Word.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4044747
+    },
+    "speech recognition": {
+        "name": "Speech Recognition",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\Speech Recognition.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4046032
+    },
+    "calculator": {
+        "name": "Calculator",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Calculator.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4046679
+    },
+    "notepad": {
+        "name": "Notepad",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Notepad.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4046826
+    },
+    "paint": {
+        "name": "Paint",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Paint.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4046962
+    },
+    "remote desktop connection": {
+        "name": "Remote Desktop Connection",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Remote Desktop Connection.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4047115
+    },
+    "snipping tool": {
+        "name": "Snipping Tool",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Snipping Tool.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.404725
+    },
+    "windows fax and scan": {
+        "name": "Windows Fax and Scan",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Windows Fax and Scan.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.40474
+    },
+    "windows media player": {
+        "name": "Windows Media Player",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Windows Media Player.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.404754
+    },
+    "wordpad": {
+        "name": "wordpad",
+        "target": "C:\\Program Files (x86)\\Windows NT\\Accessories\\wordpad.exe",
+        "kind": "exe",
+        "time": 1778616107.8024454
+    },
+    "computer management": {
+        "name": "Computer Management",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Computer Management.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4048686
+    },
+    "dfrgui": {
+        "name": "dfrgui",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\dfrgui.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4048822
+    },
+    "disk cleanup": {
+        "name": "Disk Cleanup",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Disk Cleanup.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.404895
+    },
+    "event viewer": {
+        "name": "Event Viewer",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Event Viewer.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049075
+    },
+    "iscsi initiator": {
+        "name": "iSCSI Initiator",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\iSCSI Initiator.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049206
+    },
+    "memory diagnostics tool": {
+        "name": "Memory Diagnostics Tool",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Memory Diagnostics Tool.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049342
+    },
+    "odbc data sources 32-bit": {
+        "name": "ODBC Data Sources (32-bit)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\ODBC Data Sources (32-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049485
+    },
+    "odbc data sources 64-bit": {
+        "name": "ODBC Data Sources (64-bit)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\ODBC Data Sources (64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049623
+    },
+    "performance monitor": {
+        "name": "Performance Monitor",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Performance Monitor.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049752
+    },
+    "print management": {
+        "name": "Print Management",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Print Management.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4049878
+    },
+    "recoverydrive": {
+        "name": "RecoveryDrive",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\RecoveryDrive.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.405
+    },
+    "registry editor": {
+        "name": "Registry Editor",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Registry Editor.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4050121
+    },
+    "resource monitor": {
+        "name": "Resource Monitor",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Resource Monitor.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4050245
+    },
+    "security configuration management": {
+        "name": "Security Configuration Management",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Security Configuration Management.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4050384
+    },
+    "system configuration": {
+        "name": "System Configuration",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\System Configuration.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4050586
+    },
+    "system information": {
+        "name": "System Information",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\System Information.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.405071
+    },
+    "task scheduler": {
+        "name": "Task Scheduler",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Task Scheduler.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4050868
+    },
+    "windows defender firewall with advanced security": {
+        "name": "Windows Defender Firewall with Advanced Security",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Windows Defender Firewall with Advanced Security.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4051025
+    },
+    "cheat engine 32-bit": {
+        "name": "Cheat Engine (32-bit)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine\\Cheat Engine (32-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4051776
+    },
+    "cheat engine 64-bit sse4-avx2": {
+        "name": "Cheat Engine (64-bit SSE4-AVX2)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine\\Cheat Engine (64-bit SSE4-AVX2).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4051936
+    },
+    "cheat engine 64-bit": {
+        "name": "Cheat Engine (64-bit)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine\\Cheat Engine (64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4052076
+    },
+    "cheat engine help": {
+        "name": "Cheat Engine help",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine\\Cheat Engine help.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4052212
+    },
+    "cheat engine tutorial 64-bit": {
+        "name": "Cheat Engine tutorial (64-bit)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine\\Cheat Engine tutorial (64-bit).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4052358
+    },
+    "cheat engine tutorial": {
+        "name": "Cheat Engine tutorial",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine 7.5\\Cheat Engine tutorial.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4053583
+    },
+    "cheat engine": {
+        "name": "Cheat Engine",
+        "target": "C:\\Program Files\\Cheat Engine\\Cheat Engine.exe",
+        "kind": "exe",
+        "time": 1778616107.4206176
+    },
+    "lua documentation": {
+        "name": "Lua documentation",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine 7.5\\Lua documentation.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4053733
+    },
+    "reset settings": {
+        "name": "Reset settings",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine 7.5\\Reset settings.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4053867
+    },
+    "crystaldiskinfo": {
+        "name": "CrystalDiskInfo",
+        "target": "C:\\Users\\Max\\Desktop\\CrystalDiskInfo.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.412527
+    },
+    "handbrake": {
+        "name": "HandBrake",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\HandBrake\\HandBrake.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4055629
+    },
+    "about java": {
+        "name": "About Java",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Java\\About Java.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4056418
+    },
+    "configure java": {
+        "name": "Configure Java",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Java\\Configure Java.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.405663
+    },
+    "nvidia app": {
+        "name": "NVIDIA App",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\CEF\\NVIDIA App.exe",
+        "kind": "exe",
+        "time": 1778616107.4905682
+    },
+    "nvidia broadcast": {
+        "name": "NVIDIA Broadcast",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\NVIDIA Corporation\\NVIDIA Broadcast.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4058084
+    },
+    "radmin viewer 3": {
+        "name": "Radmin Viewer 3",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Radmin VPN\\Radmin Viewer 3.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4058635
+    },
+    "radmin vpn": {
+        "name": "Radmin VPN",
+        "target": "C:\\Users\\Public\\Desktop\\Radmin VPN.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4146612
+    },
+    "клиент riot": {
+        "name": "Клиент Riot",
+        "target": "C:\\Users\\Public\\Desktop\\Клиент Riot.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4147027
+    },
+    "roblox player": {
+        "name": "Roblox Player",
+        "target": "C:\\Users\\Max\\Desktop\\Roblox Player.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4125557
+    },
+    "roblox studio": {
+        "name": "Roblox Studio",
+        "target": "C:\\Users\\Max\\Desktop\\Roblox Studio.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4125683
+    },
+    "task manager": {
+        "name": "Task Manager",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Task Manager.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4061418
+    },
+    "tlauncher": {
+        "name": "TLauncher",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.minecraft\\TLauncher.exe",
+        "kind": "exe",
+        "time": 1778616108.1003678
+    },
+    "windows powershell ise x86": {
+        "name": "Windows PowerShell ISE (x86)",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell ISE (x86).lnk",
+        "kind": "shortcut",
+        "time": 1778616107.406278
+    },
+    "windows powershell ise": {
+        "name": "Windows PowerShell ISE",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell ISE.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4062932
+    },
+    "database compare": {
+        "name": "Database Compare",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Средства Microsoft Office\\Database Compare.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4064965
+    },
+    "spreadsheet compare": {
+        "name": "Spreadsheet Compare",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Средства Microsoft Office\\Spreadsheet Compare.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4065118
+    },
+    "журнал телеметрии office": {
+        "name": "Журнал телеметрии Office",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Средства Microsoft Office\\Журнал телеметрии Office.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4065282
+    },
+    "панель мониторинга телеметрии office": {
+        "name": "Панель мониторинга телеметрии Office",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Средства Microsoft Office\\Панель мониторинга телеметрии Office.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4065454
+    },
+    "центр отправки office": {
+        "name": "Центр отправки Office",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Средства Microsoft Office\\Центр отправки Office.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.40656
+    },
+    "языковые параметры office": {
+        "name": "Языковые параметры Office",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Средства Microsoft Office\\Языковые параметры Office.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4065752
+    },
+    "15 bands graphic eq": {
+        "name": "15 Bands Graphic EQ",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\15 Bands Graphic EQ.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.406793
+    },
+    "8x8 output matrix": {
+        "name": "8x8 Output Matrix",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\8x8 Output Matrix.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.4068105
+    },
+    "macro buttons": {
+        "name": "Macro Buttons",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Macro Buttons.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.4068244
+    },
+    "readme": {
+        "name": "Readme",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Readme.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.4068375
+    },
+    "vban-2-midi": {
+        "name": "VBAN-2-MIDI",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\VBAN-2-MIDI.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.40685
+    },
+    "virtual io control panel": {
+        "name": "Virtual IO Control Panel",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Virtual IO Control Panel.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.406864
+    },
+    "vm streamer view": {
+        "name": "VM Streamer View",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\VM Streamer View.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.406877
+    },
+    "voicemeeter banana x64": {
+        "name": "Voicemeeter Banana x64",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Voicemeeter Banana x64.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.40689
+    },
+    "voicemeeter banana": {
+        "name": "Voicemeeter Banana",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Voicemeeter Banana.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.406903
+    },
+    "voicemeeter x64": {
+        "name": "Voicemeeter x64",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Voicemeeter x64.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.4069176
+    },
+    "voicemeeter": {
+        "name": "Voicemeeter",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VB Audio\\VoiceMeeter\\Voicemeeter.LNK",
+        "kind": "shortcut",
+        "time": 1778616107.40693
+    },
+    "launch app center": {
+        "name": "Launch APP Center",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Gigabyte\\APP Center\\Launch APP Center.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.407409
+    },
+    "cpu-z": {
+        "name": "CPU-Z",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\CPUID\\CPU-Z\\CPU-Z.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.407558
+    },
+    "edit cpu-z config file": {
+        "name": "Edit CPU-Z Config File",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\CPUID\\CPU-Z\\Edit CPU-Z Config File.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4075744
+    },
+    "unload kernel module": {
+        "name": "Unload kernel module",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Cheat Engine\\Kernel stuff\\Unload kernel module.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4078226
+    },
+    "character map": {
+        "name": "Character Map",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\System Tools\\Character Map.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4080026
+    },
+    "get help": {
+        "name": "Get Help",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Java\\Get Help.url",
+        "kind": "shortcut",
+        "time": 1778616107.4086149
+    },
+    "visit java.com": {
+        "name": "Visit Java.com",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Java\\Visit Java.com.url",
+        "kind": "shortcut",
+        "time": 1778616107.4086308
+    },
+    "reference documentation": {
+        "name": "Reference Documentation",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Java Development Kit\\Reference Documentation.url",
+        "kind": "shortcut",
+        "time": 1778616107.4086852
+    },
+    "steam support center": {
+        "name": "Steam Support Center",
+        "target": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Steam\\Steam Support Center.url",
+        "kind": "shortcut",
+        "time": 1778616107.408933
+    },
+    "spotify": {
+        "name": "Spotify",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Spotify\\Spotify.exe",
+        "kind": "exe",
+        "time": 1778616108.325771
+    },
+    "telegram": {
+        "name": "Telegram",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe",
+        "kind": "exe",
+        "time": 1778616108.326918
+    },
+    "torrent": {
+        "name": "µTorrent",
+        "target": "C:\\Users\\Max\\Desktop\\µTorrent.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4126308
+    },
+    "counter-strike 2": {
+        "name": "Counter-Strike 2",
+        "target": "steam://rungameid/730",
+        "kind": "steam",
+        "time": 1778616107.417077
+    },
+    "dota 2": {
+        "name": "Dota 2",
+        "target": "steam://rungameid/570",
+        "kind": "steam",
+        "time": 1778616107.4169822
+    },
+    "fortnite": {
+        "name": "Fortnite",
+        "target": "C:\\Users\\Max\\Desktop\\Fortnite.url",
+        "kind": "shortcut",
+        "time": 1778616107.4133217
+    },
+    "wallpaper engine": {
+        "name": "Wallpaper Engine",
+        "target": "steam://rungameid/431960",
+        "kind": "steam",
+        "time": 1778616107.4168859
+    },
+    "op-auto-clicker-4-1": {
+        "name": "op-auto-clicker-4-1",
+        "target": "C:\\Users\\Max\\Desktop\\op-auto-clicker-4-1.exe",
+        "kind": "shortcut",
+        "time": 1778616107.4139678
+    },
+    "cpuid cpu-z": {
+        "name": "CPUID CPU-Z",
+        "target": "C:\\Users\\Public\\Desktop\\CPUID CPU-Z.lnk",
+        "kind": "shortcut",
+        "time": 1778616107.4146333
+    },
+    "elevate": {
+        "name": "elevate",
+        "target": "C:\\Program Files\\AniLibrix\\resources\\elevate.exe",
+        "kind": "exe",
+        "time": 1778616107.420374
+    },
+    "ceregreset": {
+        "name": "ceregreset",
+        "target": "C:\\Program Files\\Cheat Engine\\ceregreset.exe",
+        "kind": "exe",
+        "time": 1778616107.4205983
+    },
+    "cheatengine-i386": {
+        "name": "cheatengine-i386",
+        "target": "C:\\Program Files\\Cheat Engine\\cheatengine-i386.exe",
+        "kind": "exe",
+        "time": 1778616107.4206345
+    },
+    "cheatengine-x86_64-sse4-avx2": {
+        "name": "cheatengine-x86_64-SSE4-AVX2",
+        "target": "C:\\Program Files\\Cheat Engine\\cheatengine-x86_64-SSE4-AVX2.exe",
+        "kind": "exe",
+        "time": 1778616107.4206522
+    },
+    "cheatengine-x86_64": {
+        "name": "cheatengine-x86_64",
+        "target": "C:\\Program Files\\Cheat Engine\\cheatengine-x86_64.exe",
+        "kind": "exe",
+        "time": 1778616107.420668
+    },
+    "dotnetdatacollector32": {
+        "name": "DotNetDataCollector32",
+        "target": "C:\\Program Files\\Cheat Engine\\DotNetDataCollector32.exe",
+        "kind": "exe",
+        "time": 1778616107.420685
+    },
+    "dotnetdatacollector64": {
+        "name": "DotNetDataCollector64",
+        "target": "C:\\Program Files\\Cheat Engine\\DotNetDataCollector64.exe",
+        "kind": "exe",
+        "time": 1778616107.4207013
+    },
+    "gtutorial-i386": {
+        "name": "gtutorial-i386",
+        "target": "C:\\Program Files\\Cheat Engine\\gtutorial-i386.exe",
+        "kind": "exe",
+        "time": 1778616107.4207163
+    },
+    "gtutorial-x86_64": {
+        "name": "gtutorial-x86_64",
+        "target": "C:\\Program Files\\Cheat Engine\\gtutorial-x86_64.exe",
+        "kind": "exe",
+        "time": 1778616107.4207313
+    },
+    "kernelmoduleunloader": {
+        "name": "Kernelmoduleunloader",
+        "target": "C:\\Program Files\\Cheat Engine\\Kernelmoduleunloader.exe",
+        "kind": "exe",
+        "time": 1778616107.4207463
+    },
+    "tutorial-x86_64": {
+        "name": "Tutorial-x86_64",
+        "target": "C:\\Program Files\\Cheat Engine\\Tutorial-x86_64.exe",
+        "kind": "exe",
+        "time": 1778616107.4207637
+    },
+    "windowsrepair": {
+        "name": "windowsrepair",
+        "target": "C:\\Program Files\\Cheat Engine\\windowsrepair.exe",
+        "kind": "exe",
+        "time": 1778616107.4207897
+    },
+    "appvcleaner": {
+        "name": "appvcleaner",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ClickToRun\\appvcleaner.exe",
+        "kind": "exe",
+        "time": 1778616107.4245906
+    },
+    "appvshnotify": {
+        "name": "AppVShNotify",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ClickToRun\\AppVShNotify.exe",
+        "kind": "exe",
+        "time": 1778616107.424611
+    },
+    "inspectorofficegadget": {
+        "name": "InspectorOfficeGadget",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ClickToRun\\InspectorOfficeGadget.exe",
+        "kind": "exe",
+        "time": 1778616107.4246323
+    },
+    "integratedoffice": {
+        "name": "IntegratedOffice",
+        "target": "C:\\Program Files\\Microsoft Office 15\\ClientX64\\IntegratedOffice.exe",
+        "kind": "exe",
+        "time": 1778616107.478986
+    },
+    "mavinject32": {
+        "name": "MavInject32",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ClickToRun\\MavInject32.exe",
+        "kind": "exe",
+        "time": 1778616107.4246645
+    },
+    "officec2rclient": {
+        "name": "OfficeC2RClient",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ClickToRun\\OfficeC2RClient.exe",
+        "kind": "exe",
+        "time": 1778616107.4246812
+    },
+    "officeclicktorun": {
+        "name": "OfficeClickToRun",
+        "target": "C:\\Program Files\\Microsoft Office 15\\ClientX64\\OfficeClickToRun.exe",
+        "kind": "exe",
+        "time": 1778616107.479005
+    },
+    "inputpersonalization": {
+        "name": "InputPersonalization",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ink\\InputPersonalization.exe",
+        "kind": "exe",
+        "time": 1778616107.4248803
+    },
+    "shapecollector": {
+        "name": "ShapeCollector",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ink\\ShapeCollector.exe",
+        "kind": "exe",
+        "time": 1778616107.4249003
+    },
+    "tabtip": {
+        "name": "TabTip",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\ink\\TabTip.exe",
+        "kind": "exe",
+        "time": 1778616107.4249165
+    },
+    "msinfo32": {
+        "name": "msinfo32",
+        "target": "C:\\Program Files (x86)\\Common Files\\Microsoft Shared\\MSInfo\\msinfo32.exe",
+        "kind": "exe",
+        "time": 1778616107.5284078
+    },
+    "liclua": {
+        "name": "LICLUA",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\OFFICE16\\LICLUA.EXE",
+        "kind": "exe",
+        "time": 1778616107.4281986
+    },
+    "ose": {
+        "name": "OSE",
+        "target": "C:\\Program Files\\Common Files\\microsoft shared\\Source Engine\\OSE.EXE",
+        "kind": "exe",
+        "time": 1778616107.4283907
+    },
+    "java": {
+        "name": "java",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\java.exe",
+        "kind": "exe",
+        "time": 1778616108.277548
+    },
+    "javac": {
+        "name": "javac",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\javac.exe",
+        "kind": "exe",
+        "time": 1778616108.2606645
+    },
+    "javaw": {
+        "name": "javaw",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\javaw.exe",
+        "kind": "exe",
+        "time": 1778616108.2775657
+    },
+    "jshell": {
+        "name": "jshell",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jshell.exe",
+        "kind": "exe",
+        "time": 1778616107.452199
+    },
+    "cpuz": {
+        "name": "cpuz",
+        "target": "C:\\Program Files\\CPUID\\CPU-Z\\cpuz.exe",
+        "kind": "exe",
+        "time": 1778616107.430396
+    },
+    "diskinfo64": {
+        "name": "DiskInfo64",
+        "target": "C:\\Program Files\\CrystalDiskInfo\\DiskInfo64.exe",
+        "kind": "exe",
+        "time": 1778616107.4304812
+    },
+    "alertmail": {
+        "name": "AlertMail",
+        "target": "C:\\Program Files\\CrystalDiskInfo\\CdiResource\\AlertMail.exe",
+        "kind": "exe",
+        "time": 1778616107.430617
+    },
+    "alertmail4": {
+        "name": "AlertMail4",
+        "target": "C:\\Program Files\\CrystalDiskInfo\\CdiResource\\AlertMail4.exe",
+        "kind": "exe",
+        "time": 1778616107.4306345
+    },
+    "alertmail48": {
+        "name": "AlertMail48",
+        "target": "C:\\Program Files\\CrystalDiskInfo\\CdiResource\\AlertMail48.exe",
+        "kind": "exe",
+        "time": 1778616107.430651
+    },
+    "opusdec": {
+        "name": "opusdec",
+        "target": "C:\\Program Files\\CrystalDiskInfo\\CdiResource\\opus\\opusdec.exe",
+        "kind": "exe",
+        "time": 1778616107.4311616
+    },
+    "fortniteclient-win64-shipping": {
+        "name": "FortniteClient-Win64-Shipping",
+        "target": "C:\\Program Files\\Epic Games\\Fortnite\\FortniteGame\\Binaries\\Win64\\FortniteClient-Win64-Shipping.exe",
+        "kind": "exe",
+        "time": 1778616107.4386024
+    },
+    "fortniteclient-win64-shipping_eac_eos": {
+        "name": "FortniteClient-Win64-Shipping_EAC_EOS",
+        "target": "C:\\Program Files\\Epic Games\\Fortnite\\FortniteGame\\Binaries\\Win64\\FortniteClient-Win64-Shipping_EAC_EOS.exe",
+        "kind": "exe",
+        "time": 1778616107.4386232
+    },
+    "fortnitelauncher": {
+        "name": "FortniteLauncher",
+        "target": "C:\\Program Files\\Epic Games\\Fortnite\\FortniteGame\\Binaries\\Win64\\FortniteLauncher.exe",
+        "kind": "exe",
+        "time": 1778616107.4386408
+    },
+    "epicgameslauncher": {
+        "name": "EpicGamesLauncher",
+        "target": "C:\\Program Files\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe",
+        "kind": "exe",
+        "time": 1778616107.4458597
+    },
+    "unrealenginelauncher": {
+        "name": "UnrealEngineLauncher",
+        "target": "C:\\Program Files\\Epic Games\\Launcher\\Engine\\Binaries\\Win64\\UnrealEngineLauncher.exe",
+        "kind": "exe",
+        "time": 1778616107.4414577
+    },
+    "unrealversionselector": {
+        "name": "UnrealVersionSelector",
+        "target": "C:\\Program Files\\Epic Games\\Launcher\\Engine\\Binaries\\Win64\\UnrealVersionSelector.exe",
+        "kind": "exe",
+        "time": 1778616107.4414754
+    },
+    "eosbootstrapper": {
+        "name": "EOSBootStrapper",
+        "target": "C:\\Program Files\\Epic Games\\Launcher\\Portal\\Extras\\EOSBootStrapper\\EOSBootStrapper.exe",
+        "kind": "exe",
+        "time": 1778616107.4495947
+    },
+    "eosoverlayrenderer-win32-shipping": {
+        "name": "EOSOverlayRenderer-Win32-Shipping",
+        "target": "C:\\Program Files (x86)\\Epic Games\\Epic Online Services\\managedArtifacts\\98bc04bc842e4906993fd6d6644ffb8d\\EOSOverlayRenderer-Win32-Shipping.exe",
+        "kind": "exe",
+        "time": 1778616107.5328906
+    },
+    "eosoverlayrenderer-win64-shipping": {
+        "name": "EOSOverlayRenderer-Win64-Shipping",
+        "target": "C:\\Program Files (x86)\\Epic Games\\Epic Online Services\\managedArtifacts\\98bc04bc842e4906993fd6d6644ffb8d\\EOSOverlayRenderer-Win64-Shipping.exe",
+        "kind": "exe",
+        "time": 1778616107.5329106
+    },
+    "extexport": {
+        "name": "ExtExport",
+        "target": "C:\\Program Files (x86)\\Internet Explorer\\ExtExport.exe",
+        "kind": "exe",
+        "time": 1778616107.535426
+    },
+    "iediagcmd": {
+        "name": "iediagcmd",
+        "target": "C:\\Program Files\\Internet Explorer\\iediagcmd.exe",
+        "kind": "exe",
+        "time": 1778616107.450799
+    },
+    "ieinstal": {
+        "name": "ieinstal",
+        "target": "C:\\Program Files (x86)\\Internet Explorer\\ieinstal.exe",
+        "kind": "exe",
+        "time": 1778616107.5354445
+    },
+    "ielowutil": {
+        "name": "ielowutil",
+        "target": "C:\\Program Files (x86)\\Internet Explorer\\ielowutil.exe",
+        "kind": "exe",
+        "time": 1778616107.5354617
+    },
+    "iexplore": {
+        "name": "iexplore",
+        "target": "C:\\Program Files (x86)\\Internet Explorer\\iexplore.exe",
+        "kind": "exe",
+        "time": 1778616107.5354786
+    },
+    "jabswitch": {
+        "name": "jabswitch",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\jabswitch.exe",
+        "kind": "exe",
+        "time": 1778616108.2774904
+    },
+    "jaccessinspector": {
+        "name": "jaccessinspector",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\jaccessinspector.exe",
+        "kind": "exe",
+        "time": 1778616108.2775111
+    },
+    "jaccesswalker": {
+        "name": "jaccesswalker",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\jaccesswalker.exe",
+        "kind": "exe",
+        "time": 1778616108.27753
+    },
+    "jar": {
+        "name": "jar",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jar.exe",
+        "kind": "exe",
+        "time": 1778616108.2606096
+    },
+    "jarsigner": {
+        "name": "jarsigner",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jarsigner.exe",
+        "kind": "exe",
+        "time": 1778616108.2606285
+    },
+    "javadoc": {
+        "name": "javadoc",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\javadoc.exe",
+        "kind": "exe",
+        "time": 1778616108.2606816
+    },
+    "javap": {
+        "name": "javap",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\javap.exe",
+        "kind": "exe",
+        "time": 1778616108.2606986
+    },
+    "jcmd": {
+        "name": "jcmd",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jcmd.exe",
+        "kind": "exe",
+        "time": 1778616107.451946
+    },
+    "jconsole": {
+        "name": "jconsole",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jconsole.exe",
+        "kind": "exe",
+        "time": 1778616107.451962
+    },
+    "jdb": {
+        "name": "jdb",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jdb.exe",
+        "kind": "exe",
+        "time": 1778616107.4519775
+    },
+    "jdeprscan": {
+        "name": "jdeprscan",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jdeprscan.exe",
+        "kind": "exe",
+        "time": 1778616108.2607331
+    },
+    "jdeps": {
+        "name": "jdeps",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jdeps.exe",
+        "kind": "exe",
+        "time": 1778616108.26075
+    },
+    "jfr": {
+        "name": "jfr",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jfr.exe",
+        "kind": "exe",
+        "time": 1778616108.2607675
+    },
+    "jhsdb": {
+        "name": "jhsdb",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jhsdb.exe",
+        "kind": "exe",
+        "time": 1778616107.4520411
+    },
+    "jimage": {
+        "name": "jimage",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jimage.exe",
+        "kind": "exe",
+        "time": 1778616108.2607849
+    },
+    "jinfo": {
+        "name": "jinfo",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jinfo.exe",
+        "kind": "exe",
+        "time": 1778616107.4520726
+    },
+    "jlink": {
+        "name": "jlink",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jlink.exe",
+        "kind": "exe",
+        "time": 1778616108.260802
+    },
+    "jmap": {
+        "name": "jmap",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jmap.exe",
+        "kind": "exe",
+        "time": 1778616107.452105
+    },
+    "jmod": {
+        "name": "jmod",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jmod.exe",
+        "kind": "exe",
+        "time": 1778616108.260819
+    },
+    "jnativescan": {
+        "name": "jnativescan",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jnativescan.exe",
+        "kind": "exe",
+        "time": 1778616107.4521365
+    },
+    "jpackage": {
+        "name": "jpackage",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\jpackage.exe",
+        "kind": "exe",
+        "time": 1778616108.2608366
+    },
+    "jps": {
+        "name": "jps",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jps.exe",
+        "kind": "exe",
+        "time": 1778616107.4521673
+    },
+    "jrunscript": {
+        "name": "jrunscript",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\jrunscript.exe",
+        "kind": "exe",
+        "time": 1778616108.2775834
+    },
+    "jstack": {
+        "name": "jstack",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jstack.exe",
+        "kind": "exe",
+        "time": 1778616107.4522145
+    },
+    "jstat": {
+        "name": "jstat",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jstat.exe",
+        "kind": "exe",
+        "time": 1778616107.4522293
+    },
+    "jstatd": {
+        "name": "jstatd",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jstatd.exe",
+        "kind": "exe",
+        "time": 1778616107.4522445
+    },
+    "jwebserver": {
+        "name": "jwebserver",
+        "target": "C:\\Program Files\\Java\\jdk-24\\bin\\jwebserver.exe",
+        "kind": "exe",
+        "time": 1778616107.4522603
+    },
+    "keytool": {
+        "name": "keytool",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\keytool.exe",
+        "kind": "exe",
+        "time": 1778616108.277601
+    },
+    "kinit": {
+        "name": "kinit",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\kinit.exe",
+        "kind": "exe",
+        "time": 1778616108.2776182
+    },
+    "klist": {
+        "name": "klist",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\klist.exe",
+        "kind": "exe",
+        "time": 1778616108.2776368
+    },
+    "ktab": {
+        "name": "ktab",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\ktab.exe",
+        "kind": "exe",
+        "time": 1778616108.2776544
+    },
+    "rmiregistry": {
+        "name": "rmiregistry",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-21.0.91-windows-x64\\bin\\rmiregistry.exe",
+        "kind": "exe",
+        "time": 1778616108.2776732
+    },
+    "serialver": {
+        "name": "serialver",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.tlauncher\\starter\\jre_default\\jre-17.0.11-windows-x64\\bin\\serialver.exe",
+        "kind": "exe",
+        "time": 1778616108.2609596
+    },
+    "java-rmi": {
+        "name": "java-rmi",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\java-rmi.exe",
+        "kind": "exe",
+        "time": 1778616107.459443
+    },
+    "javacpl": {
+        "name": "javacpl",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\javacpl.exe",
+        "kind": "exe",
+        "time": 1778616107.459478
+    },
+    "javaws": {
+        "name": "javaws",
+        "target": "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath_target_218640\\javaws.exe",
+        "kind": "exe",
+        "time": 1778616107.5302038
+    },
+    "jjs": {
+        "name": "jjs",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\jjs.exe",
+        "kind": "exe",
+        "time": 1778616107.459529
+    },
+    "jp2launcher": {
+        "name": "jp2launcher",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\jp2launcher.exe",
+        "kind": "exe",
+        "time": 1778616107.459546
+    },
+    "orbd": {
+        "name": "orbd",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\orbd.exe",
+        "kind": "exe",
+        "time": 1778616107.459628
+    },
+    "pack200": {
+        "name": "pack200",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\pack200.exe",
+        "kind": "exe",
+        "time": 1778616107.459644
+    },
+    "policytool": {
+        "name": "policytool",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\policytool.exe",
+        "kind": "exe",
+        "time": 1778616107.45966
+    },
+    "rmid": {
+        "name": "rmid",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\rmid.exe",
+        "kind": "exe",
+        "time": 1778616107.4596758
+    },
+    "servertool": {
+        "name": "servertool",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\servertool.exe",
+        "kind": "exe",
+        "time": 1778616107.4597087
+    },
+    "ssvagent": {
+        "name": "ssvagent",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\ssvagent.exe",
+        "kind": "exe",
+        "time": 1778616107.4597251
+    },
+    "tnameserv": {
+        "name": "tnameserv",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\tnameserv.exe",
+        "kind": "exe",
+        "time": 1778616107.459741
+    },
+    "unpack200": {
+        "name": "unpack200",
+        "target": "C:\\Program Files\\Java\\jre-1.8\\bin\\unpack200.exe",
+        "kind": "exe",
+        "time": 1778616107.4597569
+    },
+    "ospprearm": {
+        "name": "OSPPREARM",
+        "target": "C:\\Program Files\\Microsoft Office\\Office16\\OSPPREARM.EXE",
+        "kind": "exe",
+        "time": 1778616107.4613283
+    },
+    "appvdllsurrogate32": {
+        "name": "AppVDllSurrogate32",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Client\\AppVDllSurrogate32.exe",
+        "kind": "exe",
+        "time": 1778616107.4619951
+    },
+    "appvdllsurrogate64": {
+        "name": "AppVDllSurrogate64",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Client\\AppVDllSurrogate64.exe",
+        "kind": "exe",
+        "time": 1778616107.4620132
+    },
+    "appvlp": {
+        "name": "AppVLP",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Client\\AppVLP.exe",
+        "kind": "exe",
+        "time": 1778616107.46203
+    },
+    "integrator": {
+        "name": "Integrator",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Integration\\Integrator.exe",
+        "kind": "exe",
+        "time": 1778616107.4625325
+    },
+    "clview": {
+        "name": "CLVIEW",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\CLVIEW.EXE",
+        "kind": "exe",
+        "time": 1778616107.4647372
+    },
+    "excelcnv": {
+        "name": "excelcnv",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\excelcnv.exe",
+        "kind": "exe",
+        "time": 1778616107.4647748
+    },
+    "graph": {
+        "name": "GRAPH",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\GRAPH.EXE",
+        "kind": "exe",
+        "time": 1778616107.4647925
+    },
+    "misc": {
+        "name": "misc",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\misc.exe",
+        "kind": "exe",
+        "time": 1778616107.4648108
+    },
+    "msoadfsb": {
+        "name": "msoadfsb",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\msoadfsb.exe",
+        "kind": "exe",
+        "time": 1778616107.4648283
+    },
+    "msoasb": {
+        "name": "msoasb",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\msoasb.exe",
+        "kind": "exe",
+        "time": 1778616107.4648454
+    },
+    "msoev": {
+        "name": "msoev",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\msoev.exe",
+        "kind": "exe",
+        "time": 1778616107.4648616
+    },
+    "msohtmed": {
+        "name": "MSOHTMED",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\MSOHTMED.EXE",
+        "kind": "exe",
+        "time": 1778616107.464878
+    },
+    "msoia": {
+        "name": "msoia",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\msoia.exe",
+        "kind": "exe",
+        "time": 1778616107.4648936
+    },
+    "msosrec": {
+        "name": "MSOSREC",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\MSOSREC.EXE",
+        "kind": "exe",
+        "time": 1778616107.46491
+    },
+    "msosync": {
+        "name": "MSOSYNC",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\MSOSYNC.EXE",
+        "kind": "exe",
+        "time": 1778616107.4649265
+    },
+    "msotd": {
+        "name": "msotd",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\msotd.exe",
+        "kind": "exe",
+        "time": 1778616107.4649422
+    },
+    "msouc": {
+        "name": "MSOUC",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\MSOUC.EXE",
+        "kind": "exe",
+        "time": 1778616107.4649587
+    },
+    "msqry32": {
+        "name": "MSQRY32",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\MSQRY32.EXE",
+        "kind": "exe",
+        "time": 1778616107.464975
+    },
+    "namecontrolserver": {
+        "name": "NAMECONTROLSERVER",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\NAMECONTROLSERVER.EXE",
+        "kind": "exe",
+        "time": 1778616107.4649925
+    },
+    "officeappguardwin32": {
+        "name": "officeappguardwin32",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\officeappguardwin32.exe",
+        "kind": "exe",
+        "time": 1778616107.4650097
+    },
+    "orgchart": {
+        "name": "ORGCHART",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\ORGCHART.EXE",
+        "kind": "exe",
+        "time": 1778616107.465027
+    },
+    "pdfreflow": {
+        "name": "PDFREFLOW",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\PDFREFLOW.EXE",
+        "kind": "exe",
+        "time": 1778616107.465044
+    },
+    "perfboost": {
+        "name": "PerfBoost",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\PerfBoost.exe",
+        "kind": "exe",
+        "time": 1778616107.46506
+    },
+    "powerpnt": {
+        "name": "POWERPNT",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE",
+        "kind": "exe",
+        "time": 1778616107.4650755
+    },
+    "pptico": {
+        "name": "PPTICO",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\PPTICO.EXE",
+        "kind": "exe",
+        "time": 1778616107.4650915
+    },
+    "protocolhandler": {
+        "name": "protocolhandler",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\protocolhandler.exe",
+        "kind": "exe",
+        "time": 1778616107.4651074
+    },
+    "selfcert": {
+        "name": "SELFCERT",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\SELFCERT.EXE",
+        "kind": "exe",
+        "time": 1778616107.465144
+    },
+    "setlang": {
+        "name": "SETLANG",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\SETLANG.EXE",
+        "kind": "exe",
+        "time": 1778616107.4651597
+    },
+    "vpreview": {
+        "name": "VPREVIEW",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\VPREVIEW.EXE",
+        "kind": "exe",
+        "time": 1778616107.4651766
+    },
+    "winword": {
+        "name": "WINWORD",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+        "kind": "exe",
+        "time": 1778616107.4651928
+    },
+    "wordconv": {
+        "name": "Wordconv",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\Wordconv.exe",
+        "kind": "exe",
+        "time": 1778616107.4652085
+    },
+    "wordicon": {
+        "name": "WORDICON",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WORDICON.EXE",
+        "kind": "exe",
+        "time": 1778616107.465224
+    },
+    "xlicons": {
+        "name": "XLICONS",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\XLICONS.EXE",
+        "kind": "exe",
+        "time": 1778616107.4652398
+    },
+    "skypeserver": {
+        "name": "SKYPESERVER",
+        "target": "C:\\Program Files\\Microsoft Office\\root\\Office16\\SkypeSrv\\SKYPESERVER.EXE",
+        "kind": "exe",
+        "time": 1778616107.4732847
+    },
+    "uhssvc": {
+        "name": "uhssvc",
+        "target": "C:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe",
+        "kind": "exe",
+        "time": 1778616107.47909
+    },
+    "nvfvsdksvc_x64": {
+        "name": "nvfvsdksvc_x64",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\nvfvsdksvc_x64.exe",
+        "kind": "exe",
+        "time": 1778616107.4809713
+    },
+    "nvrla": {
+        "name": "nvrla",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\bin\\nvrla.exe",
+        "kind": "exe",
+        "time": 1778616107.4811628
+    },
+    "presentmon_x64": {
+        "name": "PresentMon_x64",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\bin\\PresentMon_x64.exe",
+        "kind": "exe",
+        "time": 1778616107.481181
+    },
+    "fvcontainer": {
+        "name": "FvContainer",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\FvContainer\\FvContainer.exe",
+        "kind": "exe",
+        "time": 1778616107.481368
+    },
+    "fvcontainer.system": {
+        "name": "FvContainer.System",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\FvContainer\\FvContainer.System.exe",
+        "kind": "exe",
+        "time": 1778616107.481386
+    },
+    "fvsdktestclient_public": {
+        "name": "FvSDKTestClient_Public",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\SDK\\FvSDKTestClient_Public.exe",
+        "kind": "exe",
+        "time": 1778616107.4816349
+    },
+    "nvcontainer": {
+        "name": "nvcontainer",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\nvcontainer.exe",
+        "kind": "exe",
+        "time": 1778616107.4886692
+    },
+    "7z": {
+        "name": "7z",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\7z.exe",
+        "kind": "exe",
+        "time": 1778616107.4902937
+    },
+    "darkmodecheck": {
+        "name": "DarkModeCheck",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\DarkModeCheck.exe",
+        "kind": "exe",
+        "time": 1778616107.4903128
+    },
+    "nvidia overlay": {
+        "name": "NVIDIA Overlay",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\CEF\\NVIDIA Overlay.exe",
+        "kind": "exe",
+        "time": 1778616107.4905877
+    },
+    "nvidia app permission": {
+        "name": "NVIDIA App Permission",
+        "target": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\CEF\\NvidiaAppPermissionOc\\NVIDIA App Permission.exe",
+        "kind": "exe",
+        "time": 1778616107.490978
+    },
+    "nvoawrappercache": {
+        "name": "NvOAWrapperCache",
+        "target": "C:\\Users\\Max\\AppData\\Local\\NVIDIA Corporation\\NVIDIA app\\NvBackend\\DAO\\6997854eedbbcec34eacb697afa1a5e49d51ade5664810550753d5fcbb0ba290\\NvOAWrapperCache.exe",
+        "kind": "exe",
+        "time": 1778616107.8930833
+    },
+    "oawrapper": {
+        "name": "OAWrapper",
+        "target": "C:\\Users\\Max\\AppData\\Local\\NVIDIA Corporation\\NVIDIA app\\NvBackend\\DAO\\6997854eedbbcec34eacb697afa1a5e49d51ade5664810550753d5fcbb0ba290\\OAWrapper.exe",
+        "kind": "exe",
+        "time": 1778616107.8931038
+    },
+    "teamviewer_desktop": {
+        "name": "TeamViewer_Desktop",
+        "target": "C:\\Program Files\\TeamViewer\\TeamViewer_Desktop.exe",
+        "kind": "exe",
+        "time": 1778616107.4958158
+    },
+    "teamviewer_note": {
+        "name": "TeamViewer_Note",
+        "target": "C:\\Program Files\\TeamViewer\\TeamViewer_Note.exe",
+        "kind": "exe",
+        "time": 1778616107.4958327
+    },
+    "tv_w32": {
+        "name": "tv_w32",
+        "target": "C:\\Program Files\\TeamViewer\\tv_w32.exe",
+        "kind": "exe",
+        "time": 1778616107.4958625
+    },
+    "tv_x64": {
+        "name": "tv_x64",
+        "target": "C:\\Program Files\\TeamViewer\\tv_x64.exe",
+        "kind": "exe",
+        "time": 1778616107.4958787
+    },
+    "writedump": {
+        "name": "WriteDump",
+        "target": "C:\\Program Files\\TeamViewer\\WriteDump.exe",
+        "kind": "exe",
+        "time": 1778616107.495906
+    },
+    "vbvoicemeetervaio_controlpanel": {
+        "name": "VBVoicemeeterVAIO_ControlPanel",
+        "target": "C:\\Program Files\\VB\\VBVoicemeeterVAIOs\\VBVoicemeeterVAIO_ControlPanel.exe",
+        "kind": "exe",
+        "time": 1778616107.4973907
+    },
+    "configsecuritypolicy": {
+        "name": "ConfigSecurityPolicy",
+        "target": "C:\\Program Files\\Windows Defender\\ConfigSecurityPolicy.exe",
+        "kind": "exe",
+        "time": 1778616107.4975326
+    },
+    "mpcmdrun": {
+        "name": "MpCmdRun",
+        "target": "C:\\Program Files\\Windows Defender\\MpCmdRun.exe",
+        "kind": "exe",
+        "time": 1778616107.4975502
+    },
+    "msmpeng": {
+        "name": "MsMpEng",
+        "target": "C:\\Program Files\\Windows Defender\\MsMpEng.exe",
+        "kind": "exe",
+        "time": 1778616107.4975672
+    },
+    "nissrv": {
+        "name": "NisSrv",
+        "target": "C:\\Program Files\\Windows Defender\\NisSrv.exe",
+        "kind": "exe",
+        "time": 1778616107.4975832
+    },
+    "offlinescannershell": {
+        "name": "OfflineScannerShell",
+        "target": "C:\\Program Files\\Windows Defender\\Offline\\OfflineScannerShell.exe",
+        "kind": "exe",
+        "time": 1778616107.4977813
+    },
+    "mssense": {
+        "name": "MsSense",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\MsSense.exe",
+        "kind": "exe",
+        "time": 1778616107.498053
+    },
+    "senseap": {
+        "name": "SenseAP",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseAP.exe",
+        "kind": "exe",
+        "time": 1778616107.4980707
+    },
+    "senseaptoast": {
+        "name": "SenseAPToast",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseAPToast.exe",
+        "kind": "exe",
+        "time": 1778616107.4980872
+    },
+    "sensecm": {
+        "name": "SenseCM",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseCM.exe",
+        "kind": "exe",
+        "time": 1778616107.4981027
+    },
+    "sensegpparser": {
+        "name": "SenseGPParser",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseGPParser.exe",
+        "kind": "exe",
+        "time": 1778616107.4981189
+    },
+    "senseidentity": {
+        "name": "SenseIdentity",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseIdentity.exe",
+        "kind": "exe",
+        "time": 1778616107.498135
+    },
+    "senseimdscollector": {
+        "name": "SenseImdsCollector",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseImdsCollector.exe",
+        "kind": "exe",
+        "time": 1778616107.498151
+    },
+    "senseir": {
+        "name": "SenseIR",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseIR.exe",
+        "kind": "exe",
+        "time": 1778616107.4981668
+    },
+    "sensendr": {
+        "name": "SenseNdr",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseNdr.exe",
+        "kind": "exe",
+        "time": 1778616107.498182
+    },
+    "sensesampleuploader": {
+        "name": "SenseSampleUploader",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseSampleUploader.exe",
+        "kind": "exe",
+        "time": 1778616107.498198
+    },
+    "sensetvm": {
+        "name": "SenseTVM",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\SenseTVM.exe",
+        "kind": "exe",
+        "time": 1778616107.4982135
+    },
+    "sensece": {
+        "name": "SenseCE",
+        "target": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\Classification\\SenseCE.exe",
+        "kind": "exe",
+        "time": 1778616107.498409
+    },
+    "wab": {
+        "name": "wab",
+        "target": "C:\\Program Files (x86)\\Windows Mail\\wab.exe",
+        "kind": "exe",
+        "time": 1778616107.8011343
+    },
+    "wabmig": {
+        "name": "wabmig",
+        "target": "C:\\Program Files (x86)\\Windows Mail\\wabmig.exe",
+        "kind": "exe",
+        "time": 1778616107.8011615
+    },
+    "wmlaunch": {
+        "name": "wmlaunch",
+        "target": "C:\\Program Files (x86)\\Windows Media Player\\wmlaunch.exe",
+        "kind": "exe",
+        "time": 1778616107.8013196
+    },
+    "wmpconfig": {
+        "name": "wmpconfig",
+        "target": "C:\\Program Files (x86)\\Windows Media Player\\wmpconfig.exe",
+        "kind": "exe",
+        "time": 1778616107.8013444
+    },
+    "wmplayer": {
+        "name": "wmplayer",
+        "target": "C:\\Program Files (x86)\\Windows Media Player\\wmplayer.exe",
+        "kind": "exe",
+        "time": 1778616107.8013682
+    },
+    "wmpnetwk": {
+        "name": "wmpnetwk",
+        "target": "C:\\Program Files\\Windows Media Player\\wmpnetwk.exe",
+        "kind": "exe",
+        "time": 1778616107.4991817
+    },
+    "wmpnscfg": {
+        "name": "wmpnscfg",
+        "target": "C:\\Program Files\\Windows Media Player\\wmpnscfg.exe",
+        "kind": "exe",
+        "time": 1778616107.4991968
+    },
+    "wmprph": {
+        "name": "wmprph",
+        "target": "C:\\Program Files (x86)\\Windows Media Player\\wmprph.exe",
+        "kind": "exe",
+        "time": 1778616107.8013928
+    },
+    "wmpshare": {
+        "name": "wmpshare",
+        "target": "C:\\Program Files (x86)\\Windows Media Player\\wmpshare.exe",
+        "kind": "exe",
+        "time": 1778616107.8014169
+    },
+    "imagingdevices": {
+        "name": "ImagingDevices",
+        "target": "C:\\Program Files (x86)\\Windows Photo Viewer\\ImagingDevices.exe",
+        "kind": "exe",
+        "time": 1778616107.802954
+    },
+    "browsercore": {
+        "name": "BrowserCore",
+        "target": "C:\\Program Files\\Windows Security\\BrowserCore\\BrowserCore.exe",
+        "kind": "exe",
+        "time": 1778616107.5006504
+    },
+    "codecpacks.vp9": {
+        "name": "codecpacks.VP9",
+        "target": "C:\\Program Files\\WindowsApps\\Microsoft.VP9VideoExtensions_1.0.41182.0_x64__8wekyb3d8bbwe\\codecpacks.VP9.exe",
+        "kind": "exe",
+        "time": 1778616107.5086637
+    },
+    "devhome": {
+        "name": "DevHome",
+        "target": "C:\\Program Files\\WindowsApps\\Microsoft.Windows.DevHome_0.2000.758.0_x64__8wekyb3d8bbwe\\DevHomeStub\\DevHome.exe",
+        "kind": "exe",
+        "time": 1778616107.512174
+    },
+    "winstore.app": {
+        "name": "WinStore.App",
+        "target": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_12107.1001.15.0_x64__8wekyb3d8bbwe\\WinStore.App.exe",
+        "kind": "exe",
+        "time": 1778616107.5177853
+    },
+    "nvcplui": {
+        "name": "nvcplui",
+        "target": "C:\\Program Files\\WindowsApps\\NVIDIACorp.NVIDIAControlPanel_8.1.969.0_x64__56jybvy8sckqj\\nvcplui.exe",
+        "kind": "exe",
+        "time": 1778616107.5201976
+    },
+    "nvgpuutilization": {
+        "name": "NvGpuUtilization",
+        "target": "C:\\Program Files\\WindowsApps\\NVIDIACorp.NVIDIAControlPanel_8.1.969.0_x64__56jybvy8sckqj\\NvGpuUtilization.exe",
+        "kind": "exe",
+        "time": 1778616107.520218
+    },
+    "rtkuwp": {
+        "name": "RtkUWP",
+        "target": "C:\\Program Files\\WindowsApps\\RealtekSemiconductorCorp.RealtekAudioControl_1.1.137.0_x64__dt26b99r8h8gj\\RtkUWP.exe",
+        "kind": "exe",
+        "time": 1778616107.5211012
+    },
+    "rar": {
+        "name": "Rar",
+        "target": "C:\\Program Files\\WinRAR\\Rar.exe",
+        "kind": "exe",
+        "time": 1778616107.5265987
+    },
+    "unrar": {
+        "name": "UnRAR",
+        "target": "C:\\Program Files\\WinRAR\\UnRAR.exe",
+        "kind": "exe",
+        "time": 1778616107.5266392
+    },
+    "jaureg": {
+        "name": "jaureg",
+        "target": "C:\\Program Files (x86)\\Common Files\\Java\\Java Update\\jaureg.exe",
+        "kind": "exe",
+        "time": 1778616107.5274894
+    },
+    "jucheck": {
+        "name": "jucheck",
+        "target": "C:\\Program Files (x86)\\Common Files\\Java\\Java Update\\jucheck.exe",
+        "kind": "exe",
+        "time": 1778616107.5275078
+    },
+    "jusched": {
+        "name": "jusched",
+        "target": "C:\\Program Files (x86)\\Common Files\\Java\\Java Update\\jusched.exe",
+        "kind": "exe",
+        "time": 1778616107.527525
+    },
+    "pipanel": {
+        "name": "pipanel",
+        "target": "C:\\Program Files (x86)\\Common Files\\Microsoft Shared\\ink\\pipanel.exe",
+        "kind": "exe",
+        "time": 1778616107.5279667
+    },
+    "tabtip32": {
+        "name": "TabTip32",
+        "target": "C:\\Program Files (x86)\\Common Files\\Microsoft Shared\\ink\\TabTip32.exe",
+        "kind": "exe",
+        "time": 1778616107.5279856
+    },
+    "drivers": {
+        "name": "drivers",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\drivers.exe",
+        "kind": "exe",
+        "time": 1778616107.727972
+    },
+    "secure_desktop_capture": {
+        "name": "secure_desktop_capture",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\secure_desktop_capture.exe",
+        "kind": "exe",
+        "time": 1778616107.7280605
+    },
+    "steamxboxutil64": {
+        "name": "steamxboxutil64",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\steamxboxutil64.exe",
+        "kind": "exe",
+        "time": 1778616107.728104
+    },
+    "easyanticheat_eos": {
+        "name": "EasyAntiCheat_EOS",
+        "target": "C:\\Program Files (x86)\\EasyAntiCheat_EOS\\EasyAntiCheat_EOS.exe",
+        "kind": "exe",
+        "time": 1778616107.5313714
+    },
+    "aida64": {
+        "name": "aida64",
+        "target": "C:\\Program Files (x86)\\FinalWire\\AIDA64 Extreme\\aida64.exe",
+        "kind": "exe",
+        "time": 1778616107.533683
+    },
+    "apcent": {
+        "name": "ApCent",
+        "target": "C:\\Program Files (x86)\\Gigabyte\\AppCenter\\ApCent.exe",
+        "kind": "exe",
+        "time": 1778616107.5339637
+    },
+    "ctrl": {
+        "name": "ctrl",
+        "target": "C:\\Program Files (x86)\\Gigabyte\\AppCenter\\ctrl.exe",
+        "kind": "exe",
+        "time": 1778616107.5339813
+    },
+    "gcupd": {
+        "name": "gcupd",
+        "target": "C:\\Program Files (x86)\\Gigabyte\\AppCenter\\gcupd.exe",
+        "kind": "exe",
+        "time": 1778616107.533998
+    },
+    "launch": {
+        "name": "Launch",
+        "target": "C:\\Program Files (x86)\\Gigabyte\\AppCenter\\Launch.exe",
+        "kind": "exe",
+        "time": 1778616107.5340137
+    },
+    "prerun": {
+        "name": "PreRun",
+        "target": "C:\\Program Files (x86)\\Gigabyte\\AppCenter\\PreRun.exe",
+        "kind": "exe",
+        "time": 1778616107.534029
+    },
+    "runupd": {
+        "name": "RunUpd",
+        "target": "C:\\Program Files (x86)\\Gigabyte\\AppCenter\\RunUpd.exe",
+        "kind": "exe",
+        "time": 1778616107.5340438
+    },
+    "msedge": {
+        "name": "msedge",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\msedge.exe",
+        "kind": "exe",
+        "time": 1778616107.5475647
+    },
+    "msedge_proxy": {
+        "name": "msedge_proxy",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\msedge_proxy.exe",
+        "kind": "exe",
+        "time": 1778616107.5476027
+    },
+    "cookie_exporter": {
+        "name": "cookie_exporter",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\cookie_exporter.exe",
+        "kind": "exe",
+        "time": 1778616107.5474904
+    },
+    "mscopilot": {
+        "name": "mscopilot",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\mscopilot.exe",
+        "kind": "exe",
+        "time": 1778616107.5475469
+    },
+    "msedgewebview2": {
+        "name": "msedgewebview2",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\msedgewebview2.exe",
+        "kind": "exe",
+        "time": 1778616107.547585
+    },
+    "msedge_pwa_launcher": {
+        "name": "msedge_pwa_launcher",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\msedge_pwa_launcher.exe",
+        "kind": "exe",
+        "time": 1778616107.54762
+    },
+    "passkey_authenticator_plugin": {
+        "name": "passkey_authenticator_plugin",
+        "target": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\148.0.3967.54\\passkey_authenticator_plugin.exe",
+        "kind": "exe",
+        "time": 1778616107.5363138
+    },
+    "uc_connector": {
+        "name": "uc_connector",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\uc_connector.exe",
+        "kind": "exe",
+        "time": 1778616107.5476615
+    },
+    "ie_to_edge_stub": {
+        "name": "ie_to_edge_stub",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\148.0.3967.54\\BHO\\ie_to_edge_stub.exe",
+        "kind": "exe",
+        "time": 1778616107.5480506
+    },
+    "microsoftedgecomregistershellarm64": {
+        "name": "MicrosoftEdgeComRegisterShellARM64",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\1.3.233.3\\MicrosoftEdgeComRegisterShellARM64.exe",
+        "kind": "exe",
+        "time": 1778616107.546335
+    },
+    "microsoftedge_x64_148.0.3967.54_147.0.3912.98": {
+        "name": "MicrosoftEdge_X64_148.0.3967.54_147.0.3912.98",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\Download\\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}\\148.0.3967.54\\MicrosoftEdge_X64_148.0.3967.54_147.0.3912.98.exe",
+        "kind": "exe",
+        "time": 1778616107.546913
+    },
+    "microsoftedge_x64_147.0.3912.60": {
+        "name": "MicrosoftEdge_X64_147.0.3912.60",
+        "target": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\Download\\{C50565E9-CCCF-44B4-BA15-5AC5C6569197}\\147.0.3912.60\\MicrosoftEdge_X64_147.0.3912.60.exe",
+        "kind": "exe",
+        "time": 1778616107.546785
+    },
+    "drvinst": {
+        "name": "drvinst",
+        "target": "C:\\Program Files (x86)\\Radmin VPN\\drvinst.exe",
+        "kind": "exe",
+        "time": 1778616107.553866
+    },
+    "radmin": {
+        "name": "Radmin",
+        "target": "C:\\Program Files (x86)\\Radmin VPN\\Radmin.exe",
+        "kind": "exe",
+        "time": 1778616107.5538862
+    },
+    "rvcontrolsvc": {
+        "name": "RvControlSvc",
+        "target": "C:\\Program Files (x86)\\Radmin VPN\\RvControlSvc.exe",
+        "kind": "exe",
+        "time": 1778616107.5539045
+    },
+    "rvguistarter": {
+        "name": "RvGuiStarter",
+        "target": "C:\\Program Files (x86)\\Radmin VPN\\RvGuiStarter.exe",
+        "kind": "exe",
+        "time": 1778616107.5539315
+    },
+    "rvrvpngui": {
+        "name": "RvRvpnGui",
+        "target": "C:\\Program Files (x86)\\Radmin VPN\\RvRvpnGui.exe",
+        "kind": "exe",
+        "time": 1778616107.5539482
+    },
+    "robloxplayerbeta": {
+        "name": "RobloxPlayerBeta",
+        "target": "C:\\Program Files (x86)\\Roblox\\Versions\\version-db4634f0e27d4d36\\RobloxPlayerBeta.exe",
+        "kind": "exe",
+        "time": 1778616107.5640323
+    },
+    "gameoverlayui": {
+        "name": "gameoverlayui",
+        "target": "C:\\Program Files (x86)\\Steam\\gameoverlayui.exe",
+        "kind": "exe",
+        "time": 1778616107.570147
+    },
+    "gameoverlayui64": {
+        "name": "gameoverlayui64",
+        "target": "C:\\Program Files (x86)\\Steam\\gameoverlayui64.exe",
+        "kind": "exe",
+        "time": 1778616107.57018
+    },
+    "steamsysinfo": {
+        "name": "steamsysinfo",
+        "target": "C:\\Program Files (x86)\\Steam\\steamsysinfo.exe",
+        "kind": "exe",
+        "time": 1778616107.5702379
+    },
+    "streaming_client": {
+        "name": "streaming_client",
+        "target": "C:\\Program Files (x86)\\Steam\\streaming_client.exe",
+        "kind": "exe",
+        "time": 1778616107.5702546
+    },
+    "writeminidump": {
+        "name": "WriteMiniDump",
+        "target": "C:\\Program Files (x86)\\Steam\\WriteMiniDump.exe",
+        "kind": "exe",
+        "time": 1778616107.5702806
+    },
+    "fossilize-replay": {
+        "name": "fossilize-replay",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\fossilize-replay.exe",
+        "kind": "exe",
+        "time": 1778616107.727992
+    },
+    "fossilize-replay64": {
+        "name": "fossilize-replay64",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\fossilize-replay64.exe",
+        "kind": "exe",
+        "time": 1778616107.7280095
+    },
+    "gldriverquery": {
+        "name": "gldriverquery",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\gldriverquery.exe",
+        "kind": "exe",
+        "time": 1778616107.728026
+    },
+    "gldriverquery64": {
+        "name": "gldriverquery64",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\gldriverquery64.exe",
+        "kind": "exe",
+        "time": 1778616107.7280414
+    },
+    "steamxboxutil": {
+        "name": "steamxboxutil",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\steamxboxutil.exe",
+        "kind": "exe",
+        "time": 1778616107.7280881
+    },
+    "steam_monitor": {
+        "name": "steam_monitor",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\steam_monitor.exe",
+        "kind": "exe",
+        "time": 1778616107.7281199
+    },
+    "vulkandriverquery": {
+        "name": "vulkandriverquery",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\vulkandriverquery.exe",
+        "kind": "exe",
+        "time": 1778616107.7281356
+    },
+    "vulkandriverquery64": {
+        "name": "vulkandriverquery64",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\vulkandriverquery64.exe",
+        "kind": "exe",
+        "time": 1778616107.7281513
+    },
+    "x64launcher": {
+        "name": "x64launcher",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\x64launcher.exe",
+        "kind": "exe",
+        "time": 1778616107.7281663
+    },
+    "x86launcher": {
+        "name": "x86launcher",
+        "target": "C:\\Program Files (x86)\\Steam\\bin\\x86launcher.exe",
+        "kind": "exe",
+        "time": 1778616107.7281816
+    },
+    "wallpaper_engine": {
+        "name": "wallpaper_engine",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\launcher.exe",
+        "kind": "exe",
+        "time": 1778616107.749214
+    },
+    "wallpaper32": {
+        "name": "wallpaper32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\distribution\\wallpaper32.exe",
+        "kind": "exe",
+        "time": 1778616107.7511966
+    },
+    "wallpaper64": {
+        "name": "wallpaper64",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\distribution\\wallpaper64.exe",
+        "kind": "exe",
+        "time": 1778616107.7512157
+    },
+    "applicationwallpaperinject32": {
+        "name": "applicationwallpaperinject32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\applicationwallpaperinject32.exe",
+        "kind": "exe",
+        "time": 1778616107.7506592
+    },
+    "applicationwallpaperinject64": {
+        "name": "applicationwallpaperinject64",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\applicationwallpaperinject64.exe",
+        "kind": "exe",
+        "time": 1778616107.7506788
+    },
+    "apputil32": {
+        "name": "apputil32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\apputil32.exe",
+        "kind": "exe",
+        "time": 1778616107.7506957
+    },
+    "diagnostics32": {
+        "name": "diagnostics32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\diagnostics32.exe",
+        "kind": "exe",
+        "time": 1778616107.7507138
+    },
+    "diagnostics64": {
+        "name": "diagnostics64",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\diagnostics64.exe",
+        "kind": "exe",
+        "time": 1778616107.75073
+    },
+    "edgewallpaper32": {
+        "name": "edgewallpaper32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\edgewallpaper32.exe",
+        "kind": "exe",
+        "time": 1778616107.7507463
+    },
+    "resourcecompiler32": {
+        "name": "resourcecompiler32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\resourcecompiler32.exe",
+        "kind": "exe",
+        "time": 1778616107.750764
+    },
+    "resourcecompiler64": {
+        "name": "resourcecompiler64",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\resourcecompiler64.exe",
+        "kind": "exe",
+        "time": 1778616107.7507799
+    },
+    "steamredownloadfixer32": {
+        "name": "steamredownloadfixer32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\steamredownloadfixer32.exe",
+        "kind": "exe",
+        "time": 1778616107.7507992
+    },
+    "ui32": {
+        "name": "ui32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\ui32.exe",
+        "kind": "exe",
+        "time": 1778616107.750817
+    },
+    "webwallpaper32": {
+        "name": "webwallpaper32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\webwallpaper32.exe",
+        "kind": "exe",
+        "time": 1778616107.7508452
+    },
+    "winrtutil32": {
+        "name": "winrtutil32",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\winrtutil32.exe",
+        "kind": "exe",
+        "time": 1778616107.7508621
+    },
+    "winrtutil64": {
+        "name": "winrtutil64",
+        "target": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\wallpaper_engine\\bin\\winrtutil64.exe",
+        "kind": "exe",
+        "time": 1778616107.7508786
+    },
+    "arenabreakoutinfiniteminiloader": {
+        "name": "ArenaBreakoutInfiniteMiniloader",
+        "target": "C:\\Users\\Max\\AppData\\Local\\ArenaBreakoutInfiniteMiniloader\\ArenaBreakoutInfiniteMiniloader.exe",
+        "kind": "exe",
+        "time": 1778616107.8099365
+    },
+    "squirrel": {
+        "name": "squirrel",
+        "target": "C:\\Users\\Max\\AppData\\Local\\FACEIT\\app-2.0.35\\squirrel.exe",
+        "kind": "exe",
+        "time": 1778616107.8286016
+    },
+    "overframe_0.0.83": {
+        "name": "Overframe_0.0.83",
+        "target": "C:\\Users\\Max\\AppData\\Local\\overframe-ow-app-updater\\pending\\Overframe_0.0.83.exe",
+        "kind": "exe",
+        "time": 1778616107.9118338
+    },
+    "python-3.13.2-amd64": {
+        "name": "python-3.13.2-amd64",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Package Cache\\{2f6912bf-a96d-496e-9d97-7d9b771df28d}\\python-3.13.2-amd64.exe",
+        "kind": "exe",
+        "time": 1778616107.9121256
+    },
+    "qtwebengineprocess": {
+        "name": "QtWebEngineProcess",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\CD Projekt Red\\REDlauncher\\QtWebEngineProcess.exe",
+        "kind": "exe",
+        "time": 1778616107.9141092
+    },
+    "redlauncher": {
+        "name": "REDlauncher",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\CD Projekt Red\\REDlauncher\\REDlauncher.exe",
+        "kind": "exe",
+        "time": 1778616107.91413
+    },
+    "ollama app": {
+        "name": "ollama app",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\Ollama\\ollama app.exe",
+        "kind": "exe",
+        "time": 1778616107.918797
+    },
+    "opera": {
+        "name": "opera",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\Opera GX\\130.0.5847.89\\opera.exe",
+        "kind": "exe",
+        "time": 1778616107.9205778
+    },
+    "opera_gx_splash": {
+        "name": "opera_gx_splash",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\Opera GX\\130.0.5847.89\\opera_gx_splash.exe",
+        "kind": "exe",
+        "time": 1778616107.9206085
+    },
+    "browser_assistant": {
+        "name": "browser_assistant",
+        "target": "C:\\Users\\Max\\AppData\\Local\\Programs\\Opera GX\\assistant\\browser_assistant.exe",
+        "kind": "exe",
+        "time": 1778616107.9212575
+    },
+    "tlauncher32bit": {
+        "name": "TLauncher32bit",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\.minecraft\\TLauncher32bit.exe",
+        "kind": "exe",
+        "time": 1778616108.10039
+    },
+    "idle": {
+        "name": "idle",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Microsoft\\Installer\\{A8BA555F-4CCF-4B73-8205-C9529D178E57}\\idle.exe",
+        "kind": "exe",
+        "time": 1778616108.2919738
+    },
+    "spotifylauncher": {
+        "name": "SpotifyLauncher",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Spotify\\SpotifyLauncher.exe",
+        "kind": "exe",
+        "time": 1778616108.3257911
+    },
+    "utorrent": {
+        "name": "utorrent",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\utorrent\\updates\\utorrent.exe",
+        "kind": "exe",
+        "time": 1778616108.3425815
+    },
+    "3.6.0_47178": {
+        "name": "3.6.0_47178",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\utorrent\\updates\\3.6.0_47178.exe",
+        "kind": "exe",
+        "time": 1778616108.3425293
+    },
+    "3.6.0_47196": {
+        "name": "3.6.0_47196",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\utorrent\\updates\\3.6.0_47196.exe",
+        "kind": "exe",
+        "time": 1778616108.3425477
+    },
+    "3.6.0_47224": {
+        "name": "3.6.0_47224",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\utorrent\\updates\\3.6.0_47224.exe",
+        "kind": "exe",
+        "time": 1778616108.3425646
+    },
+    "utorrentie": {
+        "name": "utorrentie",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\utorrent\\updates\\updates\\3.6.0_47196\\utorrentie.exe",
+        "kind": "exe",
+        "time": 1778616108.3429854
+    },
+    "airhost": {
+        "name": "airhost",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\airhost.exe",
+        "kind": "exe",
+        "time": 1778616108.3518553
+    },
+    "aomhost64": {
+        "name": "aomhost64",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\aomhost64.exe",
+        "kind": "exe",
+        "time": 1778616108.3518753
+    },
+    "cptcontrol": {
+        "name": "CptControl",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\CptControl.exe",
+        "kind": "exe",
+        "time": 1778616108.3518987
+    },
+    "cpthost": {
+        "name": "CptHost",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\CptHost.exe",
+        "kind": "exe",
+        "time": 1778616108.3519158
+    },
+    "zoom": {
+        "name": "Zoom",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\Zoom.exe",
+        "kind": "exe",
+        "time": 1778616108.3519924
+    },
+    "zoomdocconverter": {
+        "name": "ZoomDocConverter",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\ZoomDocConverter.exe",
+        "kind": "exe",
+        "time": 1778616108.3520095
+    },
+    "zoomhybridconf": {
+        "name": "ZoomHybridConf",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\ZoomHybridConf.exe",
+        "kind": "exe",
+        "time": 1778616108.3520257
+    },
+    "zoomoutlookimplugin": {
+        "name": "ZoomOutlookIMPlugin",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\ZoomOutlookIMPlugin.exe",
+        "kind": "exe",
+        "time": 1778616108.352043
+    },
+    "zoom_launcher": {
+        "name": "Zoom_launcher",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\Zoom_launcher.exe",
+        "kind": "exe",
+        "time": 1778616108.3520598
+    },
+    "zsafechecker": {
+        "name": "zSafeChecker",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\zSafeChecker.exe",
+        "kind": "exe",
+        "time": 1778616108.3520768
+    },
+    "ztscoder": {
+        "name": "zTscoder",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\zTscoder.exe",
+        "kind": "exe",
+        "time": 1778616108.3520937
+    },
+    "zwebview2agent": {
+        "name": "zWebview2Agent",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\zWebview2Agent.exe",
+        "kind": "exe",
+        "time": 1778616108.3521209
+    },
+    "zoomoutlookmapi": {
+        "name": "ZoomOutlookMAPI",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\ZoomOutlookMAPI\\ZoomOutlookMAPI.exe",
+        "kind": "exe",
+        "time": 1778616108.3526938
+    },
+    "zoomoutlookmapi64": {
+        "name": "ZoomOutlookMAPI64",
+        "target": "C:\\Users\\Max\\AppData\\Roaming\\Zoom\\bin\\ZoomOutlookMAPI\\ZoomOutlookMAPI64.exe",
+        "kind": "exe",
+        "time": 1778616108.3527126
+    }
+}
